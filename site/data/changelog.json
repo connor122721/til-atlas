@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-01",
+  "new": [],
+  "removed": [],
+  "statusChanges": [
+   {
+    "id": "NCT04571892",
+    "from": "UNKNOWN",
+    "to": "COMPLETED"
+   }
+  ]
+ },
+ {
   "date": "2026-11-23",
   "new": [
    "NCT07947043"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-23",
+  "generated": "2026-12-01",
   "fixture": false,
   "lookbackDays": 120,
   "queries": [
@@ -17,9 +17,33 @@
     "label": "Stem-like CD8 T cells in tumors"
    }
   ],
-  "newThisRun": 2
+  "newThisRun": 1
  },
  "items": [
+  {
+   "accession": "GSE347614",
+   "title": "Spatial Transcriptomics Reveals Divergent Interferon and Tissue Remodeling Programs in Immune Checkpoint Inhibitor\u2013Induced Subacute Cutaneous Lupus Erythematosus",
+   "summary": "Immune-related adverse event subacute cutaneous lupus erythematosus (irAE-SCLE) is a rare toxicity of immune checkpoint inhibitor therapy that may necessitate discontinuation of life-prolonging cancer treatment. The biological mechanisms underlying the pathogenesis of irAE-SCLE and how these differ from non-irAE SCLE remain poorly understood. Here, we report a patient with advanced melanoma who developed irAE-SCLE requiring hospitalization following two independent courses of programmed death-1 inhibitor therapy, resulting in treatment cessation on both occasions. We profiled one skin biopsy f",
+   "types": "Other",
+   "samples": 9,
+   "published": "2026-11-27",
+   "pubmed": [
+    "43020585"
+   ],
+   "modalities": [
+    "spatial",
+    "single-cell"
+   ],
+   "therapies": [
+    "Checkpoint"
+   ],
+   "queries": [
+    "mel_spatial"
+   ],
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE347614",
+   "firstSeen": "2026-12-01",
+   "inCatalog": false
+  },
   {
    "accession": "GSE355339",
    "title": "Tumor state dynamics predict clinical progression and immune escape in melanoma",
