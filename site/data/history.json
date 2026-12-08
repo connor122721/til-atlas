@@ -126,5 +126,21 @@
    "AVAILABLE": 2,
    "SUSPENDED": 2
   }
+ },
+ {
+  "date": "2026-12-08",
+  "total": 426,
+  "byStatus": {
+   "RECRUITING": 114,
+   "COMPLETED": 95,
+   "TERMINATED": 64,
+   "UNKNOWN": 59,
+   "ACTIVE_NOT_RECRUITING": 37,
+   "NOT_YET_RECRUITING": 29,
+   "WITHDRAWN": 20,
+   "ENROLLING_BY_INVITATION": 4,
+   "AVAILABLE": 2,
+   "SUSPENDED": 2
+  }
  }
 ]

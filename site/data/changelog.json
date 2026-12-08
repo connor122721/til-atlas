@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-08",
+  "new": [
+   "NCT07977372"
+  ],
+  "removed": [],
+  "statusChanges": [
+   {
+    "id": "NCT05520294",
+    "from": "UNKNOWN",
+    "to": "ACTIVE_NOT_RECRUITING"
+   },
+   {
+    "id": "NCT06559644",
+    "from": "NOT_YET_RECRUITING",
+    "to": "UNKNOWN"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "new": [],
   "removed": [],

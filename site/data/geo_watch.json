@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-01",
+  "generated": "2026-12-08",
   "fixture": false,
   "lookbackDays": 120,
   "queries": [
@@ -17,9 +17,53 @@
     "label": "Stem-like CD8 T cells in tumors"
    }
   ],
-  "newThisRun": 1
+  "newThisRun": 2
  },
  "items": [
+  {
+   "accession": "GSE343870",
+   "title": "Pan-Cancer Multi-Modal Analysis of Metastases Across Organs Identifies a Conserved Macrophage Program in Liver Metastases Associated with Immunotherapy Resistance",
+   "summary": "Background: Liver metastases (LMs) are frequently associated with resistance to immune checkpoint inhibitor (ICI) therapy. Yet, the specific features of the immune microenvironment of LMs relative to metastases at other anatomical sites remain incompletely understood due to a lack of direct, cross-comparative studies between distinct metastatic niches. Methods: We established a large-scale, pan-cancer framework integrating multiplex immunofluorescence (mIF), spatial transcriptomics, and single-cell RNA-sequencing (scRNA-seq) to directly compare the immune landscapes of liver metastases against",
+   "types": "Other",
+   "samples": 83,
+   "published": "2026-12-01",
+   "pubmed": [],
+   "modalities": [
+    "spatial",
+    "single-cell",
+    "bulk RNA"
+   ],
+   "therapies": [
+    "Checkpoint"
+   ],
+   "queries": [
+    "mel_spatial"
+   ],
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE343870",
+   "firstSeen": "2026-12-08",
+   "inCatalog": false
+  },
+  {
+   "accession": "GSE188209",
+   "title": "A CD45RO+ stem cell memory T cell population intermediate to canonical stem cell memory and central memory T cells in human cancer",
+   "summary": "Stem memory T cells (Tscm) are integral for effective immunotherapy and antitumor responses, but little is known about Tscm immunobiology in solid human tumors. Here we identify self-renewing and multipotent Tscm tumor-infiltrating lymphocytes (TILs) in human cancer and present a novel Tscm subset which expresses CD45RO, is derived from CD45RO- Tscm T cells, and is capable of self-renewal and multipotency. From the analysis of CD45RO+ Tscm differentiation, phenotyping, gene expression, and the broader TCR repertoire, we find CD45RO+ Tscm cells are hierarchically positioned in between canonical",
+   "types": "Expression profiling by high throughput sequencing",
+   "samples": 24,
+   "published": "2026-11-30",
+   "pubmed": [],
+   "modalities": [
+    "TCR"
+   ],
+   "therapies": [
+    "TIL-ACT"
+   ],
+   "queries": [
+    "til_sc"
+   ],
+   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188209",
+   "firstSeen": "2026-12-08",
+   "inCatalog": false
+  },
   {
    "accession": "GSE347614",
    "title": "Spatial Transcriptomics Reveals Divergent Interferon and Tissue Remodeling Programs in Immune Checkpoint Inhibitor\u2013Induced Subacute Cutaneous Lupus Erythematosus",
@@ -331,7 +375,9 @@
    "types": "Expression profiling by high throughput sequencing",
    "samples": 9,
    "published": "2026-09-05",
-   "pubmed": [],
+   "pubmed": [
+    "42874577"
+   ],
    "modalities": [
     "spatial"
    ],
